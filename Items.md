@@ -34,7 +34,8 @@ I dont know what the two not main implant specifiers actually mean, they seem to
 
 
 Inventoryitems.cfg lists all posible items including tarot cards, consumables and so on, and the actual items.
-For each item there exist different entries, one generic one for godlike items, and a lot of specific, handcrafted, ones for the ancient,biggodlike and morality items.
+For each item there exist different entries, one generic one for godlike items, and a lot of specific, handcrafted, ones for the ancient,biggodlike and morality items. 
+If the lists for godlike enchantments (main enchants) are final i dont know jet!
 To demonstrate this here some examples from the aetherwalker armor:
 
 Godlike:
