@@ -1,3 +1,6 @@
+Here are all relic grade items with their main, primary and secondary enchants:
+Ancient, Archeotech and Morality items are more diffiult so they will have to wait for now.
+
 
 ### arc_blade:
 relic enchants:
