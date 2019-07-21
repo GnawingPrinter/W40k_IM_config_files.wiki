@@ -1,5 +1,6 @@
 
 [PainHarvest]
+
 Gamefile | Meaning
 --- | ---
 ProgressInterval=0.5 | ?
@@ -16,16 +17,20 @@ MinimumScore=500 | Minimum score needed to "win"
 ScorePerKillHorde=1 | Score gained for horde enemy
 ScorePerKillNormal=2 | Score gained for normal enemy
 ScorePerKillMedium=6 | Score gained for medium enemy
-ScorePerKillTarget=10 | Score gained for enemy
-RewardItemPerPoint=250
+ScorePerKillTarget=10 | Propably score gained for harvester
+RewardItemPerPoint=250 | Propably points needed for a reward chest
+
 
 [Maelstrom]
-MaxProgress=10
-OrbitalStrikeMin=30.00
-OrbitalStrikeMax=35.00
-RespawnTimeMin=55.0
-RespawnTimeMax=60.0
-ScorePerKillHorde=1
-ScorePerKillNormal=1
-ScorePerKillMedium=20
-ScorePerKillCommander=50
+
+Gamefile | Meaning
+--- | ---
+MaxProgress=10 | ?
+OrbitalStrikeMin=30.00 | Minimum cool down for orbital strike
+OrbitalStrikeMax=35.00 | Maximum cool down for orbital strike
+RespawnTimeMin=55.0 | Propably minimum respawn delay for enemies
+RespawnTimeMax=60.0 | Propably maximum respawn delay for enemies
+ScorePerKillHorde=1 | Score gained for horde enemy
+ScorePerKillNormal=1 | Score gained for normalenemy
+ScorePerKillMedium=20 | Score gained for medium enemy
+ScorePerKillCommander=50 | Score gained for commander enemy
