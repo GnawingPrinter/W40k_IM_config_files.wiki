@@ -202,3 +202,44 @@ aetherwalker_armour_b_Blessed_Armour_HPregen_Duel_Blessed_Armour_HP_regen_Cheat
 	ForcedSlots=primary1,primary2
 }
 ```
+
+***
+
+Parsing those files and analyzing them ive found out:
+
+**Enchants:**
+
+Enchants have 2 fields linking them to other concept im interessted in:
+* _Artifact_Types_:
+  This field is either empty, exactly "all_item" or contains a list of items/item groups. In case it lists specific items i assume it can occure on that item.
+* _EnchantQuality_:
+ This field is allways set and can be one of: _primary_, _secondary_, _godlike_, _morality_, _gem_. It indicates which kind of enchant it is, with _godlike_ and _morality_ beeing main enchants, _primar_ and _secondary_ beeing "normal" enchants and _gem_ beeing the effects of shards and psalms/psalmcodes
+
+
+**_ArtifactTypes_** :
+* _empty_:
+  There are enchantments with empty _ArtifactTypes_ but then they are exactly one of those:
+  * Gem enchants (with exception: _Runeword_5_4_ 
+  * _godlike_ enchants for the tech adept (possibly buged)
+  * morality enchants
+* _all_item_:
+  * There is no enchant with _ArtifactTypes_ containing _all_item_ and something else
+  * All enchants with _ArtifactTypes_ = _all_item_ also have _ArtifactType_ = _godlike_ (except for Runeword_5_4 - which could be a bug)
+
+**_EnchantQuality_:**
+* _primary_/_secondary_:
+  all enchants with this types have their _ArtifactTypes_ set to something else than _empty_ or _all_item_, thus to actuall items/item groups
+* _godlike_: 
+  all enchants with this quallity have exactly the following _ArtifactTypes_:
+  * _empty_: then they are enchants for the tech adept (possibly buged)
+  * _item_all_: then they are normal main enchants
+* _morality_:
+  all enchants with this type have another field _MoralityRequirement_ beeing either "300" or "-300", and their _ArtifactTypes_ set to empty.
+* _gem_:
+  all gems except _Runeword_5_4_ have an empty _ArtifactTypes_
+
+With this we know:
+* An enchant with _ArtifactTypes_ set to something else than empty and all_item (a real item/item group) is allways a primary or secondary enchant.
+* Main enchants are of quality godlike or morality and usually have their _ArtifactTypes_ set to all_item in the _godlike_ case, and empty in the _morality_ case.
+
+  
