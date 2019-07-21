@@ -207,7 +207,7 @@ aetherwalker_armour_b_Blessed_Armour_HPregen_Duel_Blessed_Armour_HP_regen_Cheat
 
 Parsing those files and analyzing them ive found out:
 
-**Enchants:**
+## Enchants:
 
 Enchants have 2 fields linking them to other concept im interessted in:
 * _Artifact_Types_:
@@ -242,4 +242,26 @@ With this we know:
 * An enchant with _ArtifactTypes_ set to something else than empty and all_item (a real item/item group) is allways a primary or secondary enchant.
 * Main enchants are of quality godlike or morality and usually have their _ArtifactTypes_ set to all_item in the _godlike_ case, and empty in the _morality_ case.
 
-  
+
+## Items:
+Primary and Secondary enchants for a given item can be found by searching through all enchants with those types having either the item or a group the item belongs to (thats not "all_item") in its _ArtifactTypes_ list.
+
+All main enchants of a given relic item can be found by searching for its entry in inventoryitems.cfg (regex: ^itemName$) and looking at the godlikeenchantments list. I am confident in saying: this are exactly all the godlike enchants this item type can roll!
+For Ancient/Archaotech/Morality items the process is a bit more difficult: Ancient/Archaotech/Morality items are "hand crafted" in the sense, that there is an actuall item with a name in the config file, with some of the stats for that item. 
+* Ancient items:
+  *_Rarity_=_ancient_
+  *_FixedEnchants_ lists the enchants and their mini objectives to use them, the first entry in that list is usually the main enchant.
+* Archaotech items:
+  *_Rarity_=_biggodlike_
+  *_MainEnchant_: lists the main enchant and is present on all Archaotech items
+  *_PrimaryEnchants1_/_PrimaryEnchants2_/_SecondaryEnchants1_/_SecondaryEnchants2_: list different primary/secondary enchants, i dont jet know how exactly this works
+* Morality items:
+  *_Rarity_=_morality_
+  *_MainEnchant_: lists the main enchant and is not present on all Morality items
+  *_PrimaryEnchants1_/_PrimaryEnchants2_/_SecondaryEnchants1_/_SecondaryEnchants2_: list different primary/secondary enchants, i dont jet know how exactly this works
+  *_ForcedSlots_: something about forcing slots on items i gues? Dont know jet... Distinct values in the file:
+  ** primary1
+  ** primary2
+  ** primary1,primary2
+  ** secondary1
+  ** secondary1,secondary2
