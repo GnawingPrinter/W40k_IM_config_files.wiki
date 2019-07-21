@@ -1,0 +1,31 @@
+
+[PainHarvest]
+Gamefile | Meaning
+--- | ---
+ProgressInterval=0.5 | ?
+ProgressAmount=1.5 | ?
+MaxProgress=600 | ?
+SpawnInterval=50.0 | Propably the respawn time of pain harvesters
+MaxTargetCount=2 | Propably the max amount of harvesters active at once
+RespawnInterval=30.0 | Propably the respawn interval for enemies
+AllyRespawnInterval=60.0 | Allied forces respawn intervall
+TargetSafeDistanceSq=40000.0 | Propably the distance to a harvester for it to be unable to spawn
+SpawnSafeDistanceSq=10000.0 | Propably the distance to a spawnpoint for it to be unable to spawn
+RespawnDelay=10.0 | ?
+MinimumScore=500 | Minimum score needed to "win"
+ScorePerKillHorde=1 | Score gained for horde enemy
+ScorePerKillNormal=2 | Score gained for normal enemy
+ScorePerKillMedium=6 | Score gained for medium enemy
+ScorePerKillTarget=10 | Score gained for enemy
+RewardItemPerPoint=250
+
+[Maelstrom]
+MaxProgress=10
+OrbitalStrikeMin=30.00
+OrbitalStrikeMax=35.00
+RespawnTimeMin=55.0
+RespawnTimeMax=60.0
+ScorePerKillHorde=1
+ScorePerKillNormal=1
+ScorePerKillMedium=20
+ScorePerKillCommander=50
