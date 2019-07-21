@@ -244,9 +244,9 @@ With this we know:
 
 
 ## Items:
-Primary and Secondary enchants for a given item can be found by searching through all enchants with those types having either the item or a group the item belongs to (thats not "all_item") in its _ArtifactTypes_ list.
+Primary and Secondary enchants for a given item can be found by searching through all enchants (in the [enchantments.cfg file](https://github.com/GnawingPrinter/W40k_IM_config_files/blob/master/Artifact/Artifact_unpacked/enchantments.cfg)) with those types having either the item or a group the item belongs to (thats not "all_item") in its _ArtifactTypes_ list.
 
-All main enchants of a given relic item can be found by searching for its entry in inventoryitems.cfg (regex: ^itemName$) and looking at the godlikeenchantments list. I am confident in saying: this are exactly all the godlike enchants this item type can roll!
+All main enchants of a given relic item can be found by searching for its entry in [inventoryitems.cfg file](https://github.com/GnawingPrinter/W40k_IM_config_files/blob/master/Artifact/Artifact_unpacked/inventoryitems.cfg)(regex: ^itemName$) and looking at the godlikeenchantments list. I am confident in saying: this are exactly all the godlike enchants this item type can roll!
 
 For Ancient/Archaotech/Morality items the process is a bit more difficult: Ancient/Archaotech/Morality items are "hand crafted" in the sense, that there is an actuall item with a name in the config file, with some of the stats for that item. 
 
