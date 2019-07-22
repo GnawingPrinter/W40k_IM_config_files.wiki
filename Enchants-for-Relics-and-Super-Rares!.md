@@ -1,6 +1,6 @@
 In case a weapon is not listed here please look at the [item groups list](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Item-Groups) and see if its there with some other name - for example the psyker weapons are named with numbers like: force_rod and force_rod_2 and force_rod_3.
 
-Here is a list of all items with their main, primary and secondary enchants and then their ancient, archeotech and morality versions. Those versions are hand made versions of the relic weapons (made by the devs) with widly varying enchants an ways to get enchants. See [the neocore compendium (scroll a bit down)](https://neocoregames.com/en/community/warhammer-40k-inquisitor-martyr-compendium#section-loot-itemization-and-leveling) for reference on what this items actually are, and then search in here to find out, what enchantments an actuall weapon can have.
+Here is a list of all items with their main, primary and secondary enchants and then their ancient, archeotech and morality versions. Those versions are hand made versions of the relic weapons (made by the devs) with widly varying enchants an ways to get enchants. See [the neocore compendium (scroll a bit down)](https://neocoregames.com/en/community/warhammer-40k-inquisitor-martyr-compendium#section-loot-itemization-and-leveling) for reference on what this items actually are, and then search in here to find out, what enchantments an actuall weapon can have. [Here](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Enchants-per-item) is a page only containing the relic data.
 
 I dont know what exactly happens, if a weapon defines its own primary/secondary enchants, or if it forces some slots, anyway ive included the data here (if a data set hase some) so you can try to come up with your own theories.
 
@@ -7279,6 +7279,4 @@ heavy_bolter_b_BIG_weapons_crusader_ranged_fast_speed_magazine_Damage_against_sl
 
 heavy_bolter_b_BIG_weapons_crusader_ranged_fast_speed_magazine_Heal_on_Crit: 
   MainEnchant=Heal_on_Crit
-  PrimaryEnchants1=Crit_chance_and_strenght_on_slow_group_major,Critical_damage_bonus,critical_hit_chance_major,critical_hit_strength_major,Fear_on_Crit,HP_on_Crit,Knockback_on_Crit,Knockdown_on_Crit,Shock_on_Crit_normal,Slow_on_Crit_normal,Stun_on_Crit
-
-heavy_bolter_b_BIG_weapons_crusader_ranged_longrange_Damage_for_long_p
+  PrimaryEnchants1=Crit_chance_and_strenght_on_slow_group_major,Critical_damage_bonus,critical_h
