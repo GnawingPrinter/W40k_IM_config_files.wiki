@@ -1,6 +1,8 @@
 Here are all relic grade items with their main, primary and secondary enchants:
 Ancient, Archeotech and Morality items are more diffiult so they will have to wait for now.
 
+In case a weapon is not listed here please look at the [item groups list](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Item-Groups) and see if its there with some other name - for example the psyker weapons are named with numbers like: force_rod and force_rod_2 and force_rod_3.
+
 
 ### arc_blade:
 relic enchants:
