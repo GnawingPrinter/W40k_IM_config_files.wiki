@@ -7,6 +7,6 @@ I dont know what exactly happens, if a weapon defines its own primary/secondary 
 ## Numbers?
 Consult [this](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/All-Enchant-Values) page, if you want to find out on which numbers can roll for what enchant.
 
-
+## Data??
 Seems like github does not want me to put a data file this big on to their wiki ;)
 [here](https://raw.githubusercontent.com/GnawingPrinter/W40k_IM_config_files/master/All_item_enchants.txt) is a raw fiev to the markdown file, that should be here. Time to put a stupid webapp togehter i gues...
