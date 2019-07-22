@@ -2,6 +2,8 @@ In case a weapon is not listed here please look at the [item groups list](https:
 
 Here is a list of all items with their main, primary and secondary enchants and then their ancient, archeotech and morality versions. Those versions are hand made versions of the relic weapons (made by the devs) with widly varying enchants an ways to get enchants. See [the neocore compendium (scroll a bit down)](https://neocoregames.com/en/community/warhammer-40k-inquisitor-martyr-compendium#section-loot-itemization-and-leveling) for reference on what this items actually are, and then search in here to find out, what enchantments an actuall weapon can have.
 
+I dont know what exactly happens, if a weapon defines its own primary/secondary enchants, or if it forces some slots, anyway ive included the data here (if a data set hase some) so you can try to come up with your own theories.
+
 ## arc_blade:
 relic enchants:
 ```
@@ -7279,15 +7281,4 @@ heavy_bolter_b_BIG_weapons_crusader_ranged_fast_speed_magazine_Heal_on_Crit:
   MainEnchant=Heal_on_Crit
   PrimaryEnchants1=Crit_chance_and_strenght_on_slow_group_major,Critical_damage_bonus,critical_hit_chance_major,critical_hit_strength_major,Fear_on_Crit,HP_on_Crit,Knockback_on_Crit,Knockdown_on_Crit,Shock_on_Crit_normal,Slow_on_Crit_normal,Stun_on_Crit
 
-heavy_bolter_b_BIG_weapons_crusader_ranged_longrange_Damage_for_long_penalty_for_short_range: 
-  MainEnchant=Damage_for_long_penalty_for_short_range
-
-heavy_bolter_b_BIG_weapons_crusader_ranged_single_target_Area_large_damage_on_deadly_strike: 
-  MainEnchant=Area_large_damage_on_deadly_strike
-
-```
-### Morality: 
-```
-heavy_bolter_b_Blessed_Weapon_Crit_Chance_nocap_Blessed_Weapon_Crit_Chance_nocap: 
-  MainEnchant=Blessed_Weapon_Crit_Chance_nocap
-  PrimaryEnchants1=Crit_chance_and_strenght_on_slow_group_major,Critical_damage_bonus,critical_hit_chance_m
+heavy_bolter_b_BIG_weapons_crusader_ranged_longrange_Damage_for_long_p
