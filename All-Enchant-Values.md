@@ -13,9 +13,8 @@ this is something like a list of levels with their lowest possible and highest p
 * maxroll=((0.06-0.03)/(100-20) * (x-20)) + 0.03
 Some enchants get this values doubled if it gets rolled onto a double handed weapon, if so the enchant has the property _TwoHandedDouble_ set to "1"
 
-Following is a list of all primary and secondary enchants and they given interpolation points:
+Following is a list of the interpolation points for all primary and secondary enchants and then the main enchants that having actually have values (tho most of them dont grow per level) from relic,ancient and archeotech items, and then the same thing for morality items:
 
-## Enchants:
 ## Primary enchants:
 ```
 
@@ -1307,3 +1306,125 @@ Zeal_on_Crit:
 
 Zeal_per_kill:
   1=1,1	100=1,1	
+```
+## morality main enchants:
+```
+
+Blessed_Armour_Blind_Plus_Dodge_on_Struck:
+  1=1,1	100=1,1	
+
+Blessed_Armour_Damage_per_Enemy:
+  1=1,2	100=1,2	
+
+Blessed_Armour_DoT_immunity:
+  1=0.05,0.1	100=0.05,0.1	
+
+Blessed_Armour_DR_nocap:
+  1=5,5	100=5,5	
+
+Blessed_Armour_HP_on_Kill_specific:
+  1=100,100	100=100,100	
+
+Blessed_Armour_HP_regen_Cheat:
+  1=1,1	100=1,1	
+
+Blessed_Armour_Invulnerability_on_Kill:
+  1=1,1	100=1,1	
+
+Blessed_Armour_Low_Warp_Damage:
+  1=0.5,0.5	100=0.5,0.5	
+
+Blessed_Armour_Shock_on_Struck:
+  1=1,1	100=1,1	
+
+Blessed_Armour_Warp_tenth:
+  1=0.1,0.1	100=0.1,0.1	
+
+Blessed_Weapon_Blind_on_Kill:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Crit_Chance_nocap:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Damage_Against_Crowd:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Damage_Against_Demons:
+  1=0.4,0.8	100=0.4,0.8	
+
+Blessed_Weapon_Damage_Against_Types:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Heat_and_Burn:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Instagib:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Low_HP_Buff:
+  1=1,1	100=1,1	
+
+Blessed_Weapon_Shock_on_Kill:
+  1=0.5,0.5	100=0.5,0.5	
+
+Blessed_Weapon_Surprise_Buff:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Buff_from_Warp:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Damage_after_stuck:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Damage_from_Bleed_DoT:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Dodge_on_Dodge:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Flee_on_Death:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Heal_from_Poison_DoT:
+  1=1,1	100=1,1	
+
+Demonic_Armour_HP_Regen:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Low_HP_DR:
+  1=1,1	100=1,1	
+
+Demonic_Armour_Stealth_cheat:
+  1=1,1	100=1,1	
+
+Demonic_Weapon_Bleed_DoT_On_Hit:
+  1=0.2,0.5	100=0.2,0.5	
+
+Demonic_Weapon_Buff_on_Multikill:
+  1=1,1	100=1,1	
+
+Demonic_Weapon_Damage_on_Kill:
+  1=1,1	100=1,1	
+
+Demonic_Weapon_Halucination_On_Hit:
+  1=0.1,0.3	100=0.1,0.3	
+
+Demonic_Weapon_Poison_DoT_On_Hit:
+  1=0.1,0.3	100=0.1,0.3	
+
+Demonic_Weapon_Slow_on_Kill:
+  1=1,1	100=1,1	
+
+Demonic_Weapon_Spawn_Nurgling_On_Kill:
+  1=0.1,0.3	100=0.1,0.3	
+
+Demonic_Weapon_Temporary_Cellrot_On_Hit:
+  1=1,1	100=1,1	
+
+Demonic_Weapon_Warp_damage:
+  1=1,1	100=1,1	
+
+Demonic_Weapon_Warpheat_level_damage:
+  1=1,1	100=1,1	
+
+Process finished with exit code 0
