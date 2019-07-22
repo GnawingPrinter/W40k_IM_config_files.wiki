@@ -4,6 +4,9 @@ Here is a list of all items with their main, primary and secondary enchants and 
 
 I dont know what exactly happens, if a weapon defines its own primary/secondary enchants, or if it forces some slots, anyway ive included the data here (if a data set hase some) so you can try to come up with your own theories.
 
+## Numbers?
+Consult [this](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/All-Enchant-Values) page, if you want to find out on which numbers can roll for what enchant.
+
 ## arc_blade:
 relic enchants:
 ```
@@ -7277,6 +7280,4 @@ heavy_bolter_b_BIG_weapons_crusader_ranged_fast_speed_magazine_Damage_against_sl
   MainEnchant=Damage_against_slowed_shocked_with_chance_to_stun
   PrimaryEnchants1=Crit_chance_and_strenght_on_slow_group_major,increased_damage_against_slow_group_enemies_major,slow_group_duration_percent_major,slow_shock_efficiency_major,suppression_damage_percent_major
 
-heavy_bolter_b_BIG_weapons_crusader_ranged_fast_speed_magazine_Heal_on_Crit: 
-  MainEnchant=Heal_on_Crit
-  PrimaryEnchants1=Crit_chance_and_strenght_on_slow_group_major,Critical_damage_bonus,critical_h
+heavy_bolter_b_BIG_weapons_crusader_ranged_fast_speed_magazine_Heal_on_Cr
