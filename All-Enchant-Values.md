@@ -14,7 +14,7 @@ this is something like a list of levels with their lowest possible and highest p
 
 Some enchants get this values doubled if it gets rolled onto a double handed weapon, if so the enchant has the property _TwoHandedDouble_ set to "1"
 
-Some enchants define a thing called _PriorityGroup_ that most likely defines the way the bonus coming from the enchant is added to other boni.
+Some enchants define a thing called _PriorityGroup_ that most likely defines the way the bonus coming from the enchant is added to other boni. Possible values for the vield are: _base_fix_, _base_bonus_, _bonus_fix_, _bonus_multiplier_
 
 Following is a list of the interpolation points for all primary and secondary enchants and then the main enchants from relic,ancient and archeotech items, and then the same thing for morality items:
 ## Primary enchants:
