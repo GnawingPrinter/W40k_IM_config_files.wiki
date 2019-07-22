@@ -4,7 +4,20 @@ A more comprehensive list with the data for all the ancient/archeotech/morality 
 In case a weapon is not listed here please look at the [item groups list](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Item-Groups) and see if its there with some other name - for example the psyker weapons are named with numbers like: force_rod and force_rod_2 and force_rod_3.
 
 ## Enchants?
-In WH40k_IM each item comes with some kind of stats - fixed to the weapon itselfe (like armors having all res and dmg reduction, or weapons and signums having dmg), and then on top of that some randomly rolled "enchantments". This enchantments are chosen by random from a pool that is determined mostly by the items groups (eg, "1h_sword" or "armor" or a bit more detailed "weapon_1h_ranged") (see [this](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Item-Groups) page for all item groups) but can also be influenced by the exact item type (like "arc_blade" or "aetherwalker_armor"). This enchants have different categories: primary, secondary or godlike. Godlike are all the "relic enchants" most items with better than relic rarity have (the orange text enchant). But even the "normal" enchants on the body of the weapon have (according to the game files) two different types: primary and secondary. The exact meaning of this is still to be examined, but if you have some theories: here is the extracted data from the game to search through:
+In WH40k_IM each item comes with some kind of stats - fixed to the weapon itselfe (like armors having all res and dmg reduction, or weapons and signums having dmg), and then on top of that some randomly rolled "enchantments". This enchantments are chosen by random from a pool that is determined mostly by the items groups (eg, "1h_sword" or "armor" or a bit more detailed "weapon_1h_ranged") (see [this](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Item-Groups) page for all item groups) but can also be influenced by the exact item type (like "arc_blade" or "aetherwalker_armor"). This enchants have different categories: primary, secondary or godlike. Godlike are all the "relic enchants" most items with better than relic rarity have (the orange text enchant). But even the "normal" enchants on the body of the weapon have (according to the game files) two different types: primary and secondary. The exact meaning of this is still to be examined, but if you have some theories: here is the extracted data from the game to search through.
+
+## Numbers?
+For now i dont know how to interpret the game data that is somehow used to calculate which amounts of each enchant an item can get. (E.g. A signum can roll crit chance (called "critical_hit_chance_major" in the game files), but a signum lvl 10 has something like 1% crit chance and a signum lvl 80 something like 3%. the game only tells us:
+```
+	Values=(0.01;0.02),(0.012;0.022),(0.013;0.023),(0.015;0.025),(0.017;0.027),(0.018;0.028),(0.02;0.03),(0.022;0.033)
+	Values
+	{
+		1=0.01,0.02
+		20=0.02,0.03
+		100=0.04,0.06
+	}
+```
+With the Values=(x;y),(z;a)... most likely beeing from before version 2.0. As soon as i figure out the formula i'll add some quantifiers to the enchant list below.
 
 
 ## Data:
