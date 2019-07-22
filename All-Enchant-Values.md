@@ -13,7 +13,7 @@ this is something like a list of levels with their lowest possible and highest p
 * maxroll=((0.06-0.03)/(100-20) * (x-20)) + 0.03
 Some enchants get this values doubled if it gets rolled onto a double handed weapon, if so the enchant has the property _TwoHandedDouble_ set to "1"
 
-Following is a list of the interpolation points for all primary and secondary enchants and then the main enchants that having actually have values (tho most of them dont grow per level) from relic,ancient and archeotech items, and then the same thing for morality items:
+Following is a list of the interpolation points for all primary and secondary enchants and then the main enchants from relic,ancient and archeotech items, and then the same thing for morality items:
 
 ## Primary enchants:
 ```
