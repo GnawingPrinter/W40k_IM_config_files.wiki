@@ -9,6 +9,9 @@ In WH40k_IM each item comes with some kind of stats - fixed to the weapon itself
 ## Numbers?
 Consult [this](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/All-Enchant-Values) page, if you want to find out on which numbers can roll for what enchant.
 
+## How did you get this data?
+Look at the game files in the main repo, mainly the [config for enchantments](https://github.com/GnawingPrinter/W40k_IM_config_files/blob/master/Artifact/Artifact_unpacked/enchantments.cfg) and the [list of possible items](https://raw.githubusercontent.com/GnawingPrinter/W40k_IM_config_files/master/Artifact/Artifact_unpacked/inventoryitems.cfg), if you dont find anything youre interested in here, just look into those sources. If youre realy curious peek into the [shitty code](https://github.com/GnawingPrinter/WH40k_IM_items_parser) ive used to collect this.
+
 ## Data:
 ### arc_blade:
 relic enchants:
