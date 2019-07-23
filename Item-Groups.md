@@ -29,3 +29,17 @@ The Game knows about this item groups (copied here from enchantments.cfg - with 
 	weapon_2h_single=exitus_rifle,longlas_rifle,needler_sniper_rifle,sniper_rifle,autogun,boltgun,grav_gun,lasgun,heavy_bolter,melta_gun,multi_melta,plasma_cannon,plasma_gun,shotgun,radium_carbine
 	weapon_2h_spread=longlas_rifle,needler_sniper_rifle,sniper_rifle,autogun,boltgun,grenade_launcher,heavy_bolter,lasgun,plasma_cannon,plasma_gun,shotgun
 ```
+
+## Psyker weapons are as follows:
+```
+force rod = force_rod
+warp rod = force_rod_2
+telekinetic rod = force_rod_3
+
+force staff = force_staff
+pyrokinetic staff = force_staff_2
+Wyrdvain staff = force_staff_3
+
+force sword = force_sword
+biomantic sword = force_sword_2
+aether blade = force_sword_3
