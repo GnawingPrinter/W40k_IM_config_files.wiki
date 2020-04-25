@@ -4553,7 +4553,7 @@ sentinel_armor_b_Big_armours_crusader_chance_to_shock_enemy_in_melee_on_struck (
 
 
 # Morality enchants:
-```
+
 
 ## Demonic_Weapon_Slow_on_Kill:
 can appear on:
