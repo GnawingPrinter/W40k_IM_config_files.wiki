@@ -1,0 +1,274 @@
+```
+Vulnerability_on_hit_heat:
+[main_implant, neural_implant, purity_seal]
+
+Minion_Heat_damage:
+[techadeptsummon_buff, techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_tarantula_turret_weapon]
+
+Critical_damage_bonus:
+[weapon_1h, weapon_2h, signum]
+
+Minion_Damage_against_Afraid:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+suppression_per_hit_major:
+[weapon_1h, weapon_2h, shields, belts]
+
+Minion_Damage_on_Death_Explosion_Crawler:
+[techadeptsummon_vivisector_crawler_weapon]
+
+Bleed_on_physical_hit:
+[weapon_1h_phys, weapon_2h_phys, purity_seal]
+
+Minion_Shield:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+Minion_Heat_resist:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+dodge_against_ranged_major:
+[purity_seal, neural_implant]
+
+ranged_damage_reduce_major:
+[shields, armors, main_implant]
+
+Minion_Damage_against_Stunned:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Vulnerability_on_hit_warp:
+[main_implant, neural_implant, purity_seal]
+
+Movement_speed_alone:
+[armors, belts]
+
+ability_offensive_major:
+[main_implant, inoculator, inoculator_start]
+
+Minion_Ranged_damage:
+[techadeptsummon_buff, techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_tarantula_turret_weapon]
+
+Damage_alone:
+[weapon_1h_ranged, weapon_2h_ranged, eye_implant, signum]
+
+deflect_major:
+[shields, armors, purity_seal]
+
+Vulnerability_on_bleed:
+[main_implant, neural_implant, purity_seal]
+
+melee_damage_reduce_major:
+[shields, armors, main_implant]
+
+hp_per_hit_ranged_and_accessory_major:
+[weapon_1h_ranged, weapon_2h_ranged, belts]
+
+Vulnerability_on_burn:
+[main_implant, neural_implant, purity_seal]
+
+Minion_HP_per_hit:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Minion_HP_regen:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+Minion_Damage_against_Shocked_Slowed:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Minion_Warp_resist:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+ranged_damage_percent_major:
+[weapon_1h_ranged, weapon_2h_ranged, signum, eye_implant]
+
+Increase_all_physical_damage_percent_major:
+[signum, belts]
+
+resistance_heat_major:
+[armors, purity_seal, neural_implant]
+
+Fear_on_Crit:
+[purity_seal, signum]
+
+Minion_HP:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+movement_speed_major:
+[armors, neural_implant]
+
+Knockback_on_Hit:
+[shields, weapon_1h, weapon_2h]
+
+Minion_Damage_against_Normal:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+resistance_warp_major:
+[armors, purity_seal, neural_implant]
+
+inoculator_cooldown_reduction_major:
+[armors, inoculator]
+
+resistance_physical_major:
+[armors, purity_seal, neural_implant]
+
+resist_all_major:
+[armors, purity_seal, neural_implant]
+
+Minion_Speed:
+[techadeptsummon_buff, techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+melee_damage_percent_major:
+[weapon_1h_melee, weapon_2h_melee, shields, signum, eye_implant]
+
+critical_hit_chance_major:
+[weapon_1h, weapon_2h, signum, eye_implant]
+
+Minion_Damage_against_Burning:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Movement_speed_in_green:
+[armors, eye_implant, inoculator]
+
+dodge_against_melee_major:
+[purity_seal, neural_implant]
+
+vulnerability_duration_major:
+[belts, eye_implant]
+
+Movement_speed_in_threat:
+[armors, belts]
+
+Minion_HP_per_kill:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Damage_in_green:
+[belt, eye_implant, signum]
+
+Minion_Damage_reduce:
+[techadeptsummon_buff]
+
+Fear_on_Hit:
+[belts, purity_seal]
+
+Heal_from_Execution:
+[inoculator, power_armor, synskin_armor]
+
+Minion_Suppression_damage:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Minion_Damage:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+supression_resistance_max_major:
+[shields, armors, main_implant, inoculator, inoculator_start]
+
+Minion_Damage_against_Bleeding:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Minion_Damage_against_Medium:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+All_resist_in_green:
+[armors, main_implant, purity_seal]
+
+Vulnerability_on_hit_physical:
+[main_implant, neural_implant, purity_seal]
+
+suppression_regeneration_major:
+[shields, purity_seal, neural_implant, inoculator, inoculator_start]
+
+Knockback_on_Crit:
+[shields, weapon_1h, weapon_2h, purity_seal]
+
+Hp_fix_major:
+[armors, belts, main_implant, inoculator, inoculator_start]
+
+hp_regeneration_major:
+[purity_seal, belts, neural_implant, inoculator, inoculator_start]
+
+Minion_Damage_on_Death_Explosion_Kastelan:
+[techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon]
+
+critical_hit_strength_major:
+[weapon_1h, weapon_2h, signum, eye_implant]
+
+Minion_Physical_damage:
+[techadeptsummon_buff, techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Damage_reduce_in_green:
+[armors, purity_seal]
+
+Minion_Shield_regen:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+inoculator_capacity_major:
+[inoculator]
+
+damage_reduce_major:
+[armors, main_implant]
+
+Increase_all_heat_damage_percent_major:
+[signum, belts]
+
+Minion_Damage_against_Poisoned:
+[techadeptsummon_cremator_crawler_weapon, techadeptsummon_kastelan_robot_altweapon, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_destroyer_altweapon, techadeptsummon_kataphron_destroyer_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_tarantula_turret_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+ability_survival_major:
+[main_implant, inoculator, inoculator_start]
+
+Execute_chance:
+[eye_implant, neural_implant]
+
+Shock_on_Crit_normal:
+[shields, weapon_1h, weapon_2h, purity_seal]
+
+accurate_shooting_major:
+[eye_implant]
+
+Stun_on_Crit:
+[shields, weapon_1h_melee, weapon_2h_melee]
+
+HP_on_Crit:
+[weapon_1h, weapon_2h]
+
+Vulnerability_efficiency_bonust_major:
+[belts, weapon_1h, weapon_2h, signum]
+
+hp_per_hit_melee_major:
+[weapon_1h_melee, weapon_2h_melee]
+
+Shock_on_Hit:
+[weapon_1h, weapon_2h, main_implant, purity_seal]
+
+ability_special_major:
+[main_implant, neural_implant]
+
+Increase_all_warp_damage_percent_major:
+[signum, belts]
+
+Minion_Physical_resist:
+[techadeptsummon_buff, techadeptsummon_nechromechanic_turret_weapon]
+
+zeal_max_major:
+[purity_seal, eye_implant, neural_implant]
+
+Burn_on_heat_hit:
+[weapon_1h_heat, weapon_2h_heat, purity_seal]
+
+Allskill_cooldown_percent:
+[purity_seal, signum]
+
+all_damage_percent_major:
+[weapon_1h, weapon_2h, signum, eye_implant]
+
+Minion_Melee_damage:
+[techadeptsummon_buff, techadeptsummon_kastelan_robot_mainweapon, techadeptsummon_kataphron_vanguard_weapon, techadeptsummon_vivisector_crawler_weapon]
+
+Knockdown_on_Crit:
+[shields, weapon_1h_melee, weapon_2h_melee]
+
+Poison_on_physical_hit:
+[weapon_1h_phys, weapon_2h_phys, purity_seal]
+
+Vulnerability_on_poison:
+[main_implant, neural_implant, purity_seal]
+```
