@@ -456,7 +456,8 @@ Suppression_resist_from_survival
 ```
 
 
-## Relic enchants (Contains "normal" relic enchants and Ancient Relic enchants, see [Relic enchants with items](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Relic-Enchants-with-items) for a more detailed list):
+## Relic enchants
+Contains "normal" relic enchants, ancient relic enchants and archeotech enchants, see [Relic enchants with items](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Relic-Enchants-with-items) for a more detailed list):
 ```
 AOE_damage_bonus_to_spells
 Area_damage_after_10_kills
