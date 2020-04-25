@@ -13,7 +13,8 @@ Consult [this](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/All-E
 Look at the game files in the main repo, mainly the [config for enchantments](https://github.com/GnawingPrinter/W40k_IM_config_files/blob/master/Artifact/Artifact_unpacked/enchantments.cfg) and the [list of possible items](https://raw.githubusercontent.com/GnawingPrinter/W40k_IM_config_files/master/Artifact/Artifact_unpacked/inventoryitems.cfg), if you dont find anything youre interested in here, just look into those sources. If youre realy curious peek into the [shitty code](https://github.com/GnawingPrinter/WH40k_IM_items_parser) ive used to collect this.
 
 ## Data:
-### arc_blade:
+
+## arc_blade:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -75,7 +76,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### arc_rifle:
+## arc_rifle:
 relic enchants:
 ```
 bleed_on_crit
@@ -84,10 +85,11 @@ chance_to_double_damage_and_healing
 damage_for_long_penalty_for_short_range
 double_suppression_damage_on_crit
 godlike_damage_after_summon
+godlike_damage_from_reserve
 godlike_damage_per_minion_in_big_aura
 godlike_datapool_per_kill
 godlike_datapool_per_kill_on_high_reserve
-godlike_minion_damage_on_kill
+godlike_hp_per_hit_for_everyone
 godlike_ranged_damage_per_turret
 godlike_summon_cost_on_kill
 shock_small_aura_on_kill
@@ -124,7 +126,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### arc_sword:
+## arc_sword:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -186,7 +188,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### assassin_power_sword:
+## assassin_power_sword:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -248,7 +250,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### autogun:
+## autogun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -305,7 +307,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### autopistol:
+## autopistol:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -362,7 +364,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### belt:
+## belt:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -422,7 +424,7 @@ slow_on_crit_normal
 suppression_per_kill_major
 ```
 
-### belt_forcefield:
+## belt_forcefield:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -481,7 +483,7 @@ slow_on_crit_normal
 suppression_per_kill_major
 ```
 
-### belt_grenade:
+## belt_grenade:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -541,7 +543,7 @@ slow_on_crit_normal
 suppression_per_kill_major
 ```
 
-### belt_mine:
+## belt_mine:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -601,7 +603,7 @@ slow_on_crit_normal
 suppression_per_kill_major
 ```
 
-### belt_psyker:
+## belt_psyker:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -642,7 +644,6 @@ bleed_damage
 bonus_damage_biomancy_major
 bonus_damage_pyromancy_major
 burn_damage
-damage_from_execution
 damage_in_exposed
 damage_percent_against_bleeding_enemies_major
 dot_duration_percent_major
@@ -661,7 +662,7 @@ slow_on_crit_normal
 suppression_per_kill_major
 ```
 
-### belt_techadept:
+## belt_techadept:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -700,7 +701,6 @@ secondary enchants:
 ```
 bleed_damage
 burn_damage
-damage_from_execution
 damage_in_exposed
 damage_percent_against_bleeding_enemies_major
 dot_duration_percent_major
@@ -719,7 +719,7 @@ slow_on_crit_normal
 suppression_per_kill_major
 ```
 
-### bolt_pistol:
+## bolt_pistol:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -776,7 +776,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### boltgun:
+## boltgun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -833,7 +833,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### carthean_sword:
+## carthean_sword:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -896,7 +896,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### chainsword:
+## chainsword:
 relic enchants:
 ```
 bleed_on_crit
@@ -950,7 +950,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### death_cult_blade:
+## death_cult_blade:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -1012,7 +1012,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### eviscerator:
+## eviscerator:
 relic enchants:
 ```
 bleed_on_crit
@@ -1070,7 +1070,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### exitus_rifle:
+## exitus_rifle:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -1132,7 +1132,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### eye_implant:
+## eye_implant:
 relic enchants:
 ```
 godlike_bleed_duration_dot_long
@@ -1196,7 +1196,7 @@ slow_shock_efficiency_major
 stun_after_deflect_in_melee_major
 ```
 
-### force_rod:
+## force_rod:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1249,7 +1249,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_rod_2:
+## force_rod_2:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1300,7 +1300,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_rod_3:
+## force_rod_3:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1351,7 +1351,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_staff:
+## force_staff:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1404,7 +1404,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_staff_2:
+## force_staff_2:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1455,7 +1455,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_staff_3:
+## force_staff_3:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1508,66 +1508,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_sword:
-relic enchants:
-```
-aoe_damage_bonus_to_spells
-area_damage_after_10_kills
-area_damage_when_stunned_enemy_killed
-area_large_damage_on_deadly_strike
-bonus_damage_based_on_warp_heat
-bonus_dot_damage_long_cooldown_skills
-chance_to_area_damage_based_on_warp_heat
-chance_to_area_large_damage_in_force_weapon
-chance_to_enemies_explode
-chance_to_lightning_bolt_in_area
-chance_to_stun_after_killing
-damage_reduce_based_on_debuff
-double_suppression_damage_on_crit
-heal_on_crit
-heal_on_deadly_strikes
-heal_on_kill_daemon
-more_warp_damage_on_low_life
-rosarius_force_field_on_crit
-warp_heat_reduction_bonus
-```
-primary enchants:
-```
-all_damage_percent_major
-burn_on_heat_hit
-critical_damage_bonus
-critical_hit_chance_major
-critical_hit_strength_major
-hp_on_crit
-hp_per_hit_melee_major
-knockback_on_crit
-knockback_on_hit
-knockdown_on_crit
-melee_damage_percent_major
-shock_on_crit_normal
-shock_on_hit
-stun_on_crit
-suppression_per_hit_major
-vulnerability_efficiency_bonust_major
-```
-secondary enchants:
-```
-bonus_damage_biomancy_major
-bonus_damage_pyromancy_major
-damage_after_deflect_major
-damage_bonus_in_crowd_major
-damage_percent_against_bleeding_enemies_major
-hp_per_kill_major
-increased_damage_against_slow_group_enemies_major
-slow_group_duration_percent_major
-slow_on_crit_normal
-slow_on_hit
-slow_shock_efficiency_major
-suppression_damage_percent_major
-suppression_per_kill_major
-```
-
-### force_sword_2:
+## force_sword:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1626,7 +1567,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### force_sword_3:
+## force_sword_2:
 relic enchants:
 ```
 aoe_damage_bonus_to_spells
@@ -1685,7 +1626,66 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### grav_gun:
+## force_sword_3:
+relic enchants:
+```
+aoe_damage_bonus_to_spells
+area_damage_after_10_kills
+area_damage_when_stunned_enemy_killed
+area_large_damage_on_deadly_strike
+bonus_damage_based_on_warp_heat
+bonus_dot_damage_long_cooldown_skills
+chance_to_area_damage_based_on_warp_heat
+chance_to_area_large_damage_in_force_weapon
+chance_to_enemies_explode
+chance_to_lightning_bolt_in_area
+chance_to_stun_after_killing
+damage_reduce_based_on_debuff
+double_suppression_damage_on_crit
+heal_on_crit
+heal_on_deadly_strikes
+heal_on_kill_daemon
+more_warp_damage_on_low_life
+rosarius_force_field_on_crit
+warp_heat_reduction_bonus
+```
+primary enchants:
+```
+all_damage_percent_major
+burn_on_heat_hit
+critical_damage_bonus
+critical_hit_chance_major
+critical_hit_strength_major
+hp_on_crit
+hp_per_hit_melee_major
+knockback_on_crit
+knockback_on_hit
+knockdown_on_crit
+melee_damage_percent_major
+shock_on_crit_normal
+shock_on_hit
+stun_on_crit
+suppression_per_hit_major
+vulnerability_efficiency_bonust_major
+```
+secondary enchants:
+```
+bonus_damage_biomancy_major
+bonus_damage_pyromancy_major
+damage_after_deflect_major
+damage_bonus_in_crowd_major
+damage_percent_against_bleeding_enemies_major
+hp_per_kill_major
+increased_damage_against_slow_group_enemies_major
+slow_group_duration_percent_major
+slow_on_crit_normal
+slow_on_hit
+slow_shock_efficiency_major
+suppression_damage_percent_major
+suppression_per_kill_major
+```
+
+## grav_gun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -1742,7 +1742,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### grav_pistol:
+## grav_pistol:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -1797,7 +1797,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### greataxe:
+## greataxe:
 relic enchants:
 ```
 bonus_dot_damage_long_cooldown_skills
@@ -1860,7 +1860,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### greatsword:
+## greatsword:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -1921,7 +1921,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### grenade_launcher:
+## grenade_launcher:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -1977,7 +1977,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### heavy_bolter:
+## heavy_bolter:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2034,7 +2034,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### heavy_flamer:
+## heavy_flamer:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2086,21 +2086,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### iinferno_pistol:
-relic enchants:
-```
-
-```
-primary enchants:
-```
-
-```
-secondary enchants:
-```
-overheat_reduction_major
-```
-
-### inferno_pistol:
+## inferno_pistol:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2137,6 +2123,7 @@ secondary enchants:
 damage_percent_against_bleeding_enemies_major
 hp_per_kill_major
 increased_damage_against_slow_group_enemies_major
+overheat_reduction_major
 skill1_cooldown_percent_major
 skill1_damage_percent_major
 skill2_cooldown_percent_major
@@ -2153,7 +2140,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### inoculator:
+## inoculator:
 relic enchants:
 ```
 godlike_berserk_from_large_damage
@@ -2201,7 +2188,7 @@ movement_speed_in_exposed
 suppression_resist_from_survival
 ```
 
-### lasgun:
+## lasgun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2257,7 +2244,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### laspistol:
+## laspistol:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2313,7 +2300,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### longlas_rifle:
+## longlas_rifle:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2374,7 +2361,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### main_implant:
+## main_implant:
 relic enchants:
 ```
 godlike_berserk_from_massacre
@@ -2442,7 +2429,7 @@ suppression_from_execution
 suppression_resist_from_survival
 ```
 
-### melta_gun:
+## melta_gun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2496,7 +2483,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### multi_melta:
+## multi_melta:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2550,7 +2537,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### needler_sniper_rifle:
+## needler_sniper_rifle:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -2611,7 +2598,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### neural_implant:
+## neural_implant:
 relic enchants:
 ```
 godlike_all_resist_in_exposed
@@ -2681,7 +2668,7 @@ suffered_slow_stun_duration_major
 suppression_from_execution
 ```
 
-### null_rod:
+## null_rod:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -2742,7 +2729,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### omnissian_axe:
+## omnissian_axe:
 relic enchants:
 ```
 bleed_on_crit
@@ -2751,11 +2738,11 @@ chance_to_double_damage_and_healing
 chance_to_stun_after_killing
 double_suppression_damage_on_crit
 godlike_damage_after_summon
+godlike_damage_from_reserve
 godlike_damage_per_minion_in_big_aura
 godlike_datapool_per_kill
 godlike_datapool_per_kill_on_high_reserve
 godlike_hp_per_hit_for_everyone
-godlike_minion_damage_on_kill
 godlike_summon_cost_on_kill
 heal_on_deadly_strikes
 shock_small_aura_on_kill
@@ -2796,7 +2783,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### plasma_cannon:
+## plasma_cannon:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2850,7 +2837,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### plasma_gun:
+## plasma_gun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2904,7 +2891,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### plasma_pistol:
+## plasma_pistol:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -2958,7 +2945,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### power_armor:
+## power_armor:
 relic enchants:
 ```
 bonus_movement_speed_based_on_suppression
@@ -3014,7 +3001,7 @@ stun_after_deflect_in_melee_major
 suppression_resist_from_survival
 ```
 
-### power_axe:
+## power_axe:
 relic enchants:
 ```
 chance_knockback_and_slow_on_hit
@@ -3072,7 +3059,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### power_hammer:
+## power_hammer:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -3131,7 +3118,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### power_sword:
+## power_sword:
 relic enchants:
 ```
 area_large_damage_on_deadly_strike
@@ -3188,7 +3175,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### psyker_armor:
+## psyker_armor:
 relic enchants:
 ```
 bonus_movement_speed_based_on_suppression
@@ -3243,7 +3230,7 @@ stun_after_deflect_in_melee_major
 suppression_resist_from_survival
 ```
 
-### purity_seal:
+## purity_seal:
 relic enchants:
 ```
 godlike_dot_bleed_in_berserk_special
@@ -3313,7 +3300,7 @@ poison_suppression_bonus
 slow_on_hit
 ```
 
-### radium_carbine:
+## radium_carbine:
 relic enchants:
 ```
 bleed_on_crit
@@ -3322,10 +3309,11 @@ chance_to_double_damage_and_healing
 damage_for_long_penalty_for_short_range
 double_suppression_damage_on_crit
 godlike_damage_after_summon
+godlike_damage_from_reserve
 godlike_damage_per_minion_in_big_aura
 godlike_datapool_per_kill
 godlike_datapool_per_kill_on_high_reserve
-godlike_minion_damage_on_kill
+godlike_hp_per_hit_for_everyone
 godlike_ranged_damage_per_turret
 godlike_summon_cost_on_kill
 shock_small_aura_on_kill
@@ -3364,7 +3352,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### shock_maul:
+## shock_maul:
 relic enchants:
 ```
 
@@ -3397,7 +3385,6 @@ damage_percent_against_bleeding_enemies_major
 hp_per_kill_major
 increased_damage_against_slow_group_enemies_major
 skill1_cooldown_percent_major
-skill1_damage_percent_major
 skill2_cooldown_percent_major
 skill2_damage_percent_major
 slow_group_duration_percent_major
@@ -3408,7 +3395,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### shotgun:
+## shotgun:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -3464,7 +3451,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### signum:
+## signum:
 relic enchants:
 ```
 godlike_bleeding_on_physical_hit
@@ -3537,7 +3524,7 @@ single_target_skills_damage_major
 suppression_damage_percent_major
 ```
 
-### sniper_rifle:
+## sniper_rifle:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -3599,7 +3586,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### storm_shield:
+## storm_shield:
 relic enchants:
 ```
 bonus_damage_after_blocking
@@ -3637,7 +3624,6 @@ fleshbane_tag_skills_damage_percent_major
 knockback_tag_skills_damage_percent_major
 single_target_skills_damage_major
 skill1_cooldown_percent_major
-skill1_damage_percent_major
 skill2_cooldown_percent_major
 skill2_damage_percent_major
 suffered_slow_stun_duration_major
@@ -3646,7 +3632,7 @@ suppression_per_deflect_major
 suppression_per_kill_major
 ```
 
-### suppression_shield:
+## suppression_shield:
 relic enchants:
 ```
 bonus_damage_after_blocking
@@ -3684,7 +3670,6 @@ fleshbane_tag_skills_damage_percent_major
 knockback_tag_skills_damage_percent_major
 single_target_skills_damage_major
 skill1_cooldown_percent_major
-skill1_damage_percent_major
 skill2_cooldown_percent_major
 skill2_damage_percent_major
 suffered_slow_stun_duration_major
@@ -3693,7 +3678,7 @@ suppression_per_deflect_major
 suppression_per_kill_major
 ```
 
-### synskin_armor:
+## synskin_armor:
 relic enchants:
 ```
 bonus_crit_in_surprise
@@ -3748,7 +3733,7 @@ stun_after_deflect_in_melee_major
 suppression_resist_from_survival
 ```
 
-### techadept_armour:
+## techadept_armour:
 relic enchants:
 ```
 bonus_movement_speed_based_on_suppression
@@ -3802,7 +3787,362 @@ stun_after_deflect_in_melee_major
 suppression_resist_from_survival
 ```
 
-### thunder_hammer:
+## techadeptsummon_buff:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage_reduce
+minion_heat_damage
+minion_heat_resist
+minion_hp
+minion_hp_regen
+minion_melee_damage
+minion_physical_damage
+minion_physical_resist
+minion_ranged_damage
+minion_shield
+minion_shield_regen
+minion_speed
+minion_warp_resist
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_cremator_crawler_weapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_heat_damage
+minion_hp_per_hit
+minion_hp_per_kill
+minion_physical_damage
+minion_ranged_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_kastelan_robot_altweapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_damage_on_death_explosion_kastelan
+minion_heat_damage
+minion_hp_per_hit
+minion_hp_per_kill
+minion_ranged_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_kastelan_robot_mainweapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_damage_on_death_explosion_kastelan
+minion_hp_per_hit
+minion_hp_per_kill
+minion_melee_damage
+minion_physical_damage
+minion_ranged_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_kataphron_destroyer_altweapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_hp_per_hit
+minion_hp_per_kill
+minion_physical_damage
+minion_ranged_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_kataphron_destroyer_mainweapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_heat_damage
+minion_hp_per_hit
+minion_hp_per_kill
+minion_ranged_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_kataphron_vanguard_weapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_hp_per_hit
+minion_hp_per_kill
+minion_melee_damage
+minion_physical_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_nechromechanic_turret_weapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_heat_resist
+minion_hp
+minion_hp_regen
+minion_physical_resist
+minion_shield
+minion_shield_regen
+minion_warp_resist
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_tarantula_turret_weapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_heat_damage
+minion_hp_per_hit
+minion_hp_per_kill
+minion_physical_damage
+minion_ranged_damage
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## techadeptsummon_vivisector_crawler_weapon:
+relic enchants:
+```
+miniongodlike_damage
+miniongodlike_damage_from_reserve
+miniongodlike_damage_on_low_hp
+miniongodlike_heat_resist
+miniongodlike_hp_from_reserve
+miniongodlike_knockback_immunity
+miniongodlike_physical_resist
+miniongodlike_slow_immunity
+miniongodlike_stun_immunity
+```
+primary enchants:
+```
+minion_damage
+minion_damage_against_afraid
+minion_damage_against_bleeding
+minion_damage_against_burning
+minion_damage_against_medium
+minion_damage_against_normal
+minion_damage_against_poisoned
+minion_damage_against_shocked_slowed
+minion_damage_against_stunned
+minion_damage_on_death_explosion_crawler
+minion_hp_per_hit
+minion_hp_per_kill
+minion_melee_damage
+minion_physical_damage
+minion_speed
+minion_suppression_damage
+```
+secondary enchants:
+```
+
+```
+
+## thunder_hammer:
 relic enchants:
 ```
 area_damage_after_10_kills
@@ -3865,7 +4205,7 @@ suppression_damage_percent_major
 suppression_per_kill_major
 ```
 
-### voltaic_axe:
+## voltaic_axe:
 relic enchants:
 ```
 bleed_on_crit
@@ -3874,11 +4214,11 @@ chance_to_double_damage_and_healing
 chance_to_stun_after_killing
 double_suppression_damage_on_crit
 godlike_damage_after_summon
+godlike_damage_from_reserve
 godlike_damage_per_minion_in_big_aura
 godlike_datapool_per_kill
 godlike_datapool_per_kill_on_high_reserve
 godlike_hp_per_hit_for_everyone
-godlike_minion_damage_on_kill
 godlike_summon_cost_on_kill
 heal_on_deadly_strikes
 shock_small_aura_on_kill
