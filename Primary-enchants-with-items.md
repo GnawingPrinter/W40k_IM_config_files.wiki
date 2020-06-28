@@ -180,12 +180,89 @@ wardrug_basic_b_BIG_inoculator_Godlike_Exposed_bonus
 warpbound_armour_b_Blessed_Armour_HPTank_Blessed_Armour_HP_on_Kill_specific
 ```
 
+## AOE_Damage_Bonus_Major:
+can be found on:
+```
+all_item
+belt
+eye_implant
+main_implant
+neural_implant
+weapon_1h
+weapon_2h
+```
+
+special items:
+```
+
+```
+
 ## Bleed_on_physical_hit:
 can be found on:
 ```
 purity_seal
 weapon_1h_phys
 weapon_2h_phys
+```
+
+special items:
+```
+
+```
+
+## bonus_damage_biomancy_major:
+can be found on:
+```
+belt_psyker
+force_rod
+force_rod_2
+force_rod_3
+force_staff
+force_staff_2
+force_staff_3
+force_sword
+force_sword_2
+force_sword_3
+```
+
+special items:
+```
+
+```
+
+## bonus_damage_pyromancy_major:
+can be found on:
+```
+belt_psyker
+force_rod
+force_rod_2
+force_rod_3
+force_staff
+force_staff_2
+force_staff_3
+force_sword
+force_sword_2
+force_sword_3
+```
+
+special items:
+```
+
+```
+
+## bonus_damage_telekinesis_major:
+can be found on:
+```
+belt_psyker
+force_rod
+force_rod_2
+force_rod_3
+force_staff
+force_staff_2
+force_staff_3
+force_sword
+force_sword_2
+force_sword_3
 ```
 
 special items:
@@ -450,6 +527,48 @@ wardrug_basic_b_BIG_inoculator_Godlike_Exposed_bonus
 wardrug_basic_b_BIG_inoculator_Godlike_Focused_in_green
 ```
 
+## Damage_Bonus_PP_Bio_Lightning:
+can be found on:
+```
+eye_implant
+force_rod
+force_rod_2
+force_rod_3
+force_staff
+force_staff_2
+force_staff_3
+force_sword
+force_sword_2
+force_sword_3
+main_implant
+```
+
+special items:
+```
+
+```
+
+## Damage_Bonus_PP_Telekinesis_Shockwave:
+can be found on:
+```
+eye_implant
+force_rod
+force_rod_2
+force_rod_3
+force_staff
+force_staff_2
+force_staff_3
+force_sword
+force_sword_2
+force_sword_3
+main_implant
+```
+
+special items:
+```
+
+```
+
 ## Damage_in_green:
 can be found on:
 ```
@@ -467,15 +586,18 @@ autopistol_b_Blessed_Weapon_Damage_Against_Demon_ranged_Blessed_Weapon_Damage_Ag
 belt_deflector_field_generator_b_BIG_belts_Godlike_Crit_Chance_Crit_Strength_per_Berserk
 belt_deflector_field_generator_b_BIG_belts_Godlike_Crit_Chance_per_Enraged
 belt_deflector_field_generator_b_BIG_belts_Godlike_HP_per_hit_per_Berserk
+belt_deflector_field_generator_b_s1_sash_of_melting_Godlike_Heat_Vulnerability_on_Burn
 belt_frag_grenade_b_BIG_belts_Godlike_Crit_Chance_Crit_Strength_per_Berserk
 belt_frag_grenade_b_BIG_belts_Godlike_Crit_Chance_per_Enraged
 belt_frag_grenade_b_BIG_belts_Godlike_HP_per_hit_per_Berserk
+belt_frag_grenade_b_s1_sash_of_melting_Godlike_Heat_Vulnerability_on_Burn
 belt_fuse_delayed_grenade_b_BIG_belts_Godlike_Crit_Chance_Crit_Strength_per_Berserk
 belt_fuse_delayed_grenade_b_BIG_belts_Godlike_Crit_Chance_per_Enraged
 belt_fuse_delayed_grenade_b_BIG_belts_Godlike_HP_per_hit_per_Berserk
 belt_personal_void_shield_b_BIG_belts_Godlike_Crit_Chance_Crit_Strength_per_Berserk
 belt_personal_void_shield_b_BIG_belts_Godlike_Crit_Chance_per_Enraged
 belt_personal_void_shield_b_BIG_belts_Godlike_HP_per_hit_per_Berserk
+belt_personal_void_shield_b_s1_sash_of_melting_Godlike_Heat_Vulnerability_on_Burn
 belt_psyker_b_BIG_belts_Godlike_Crit_Chance_Crit_Strength_per_Berserk
 belt_psyker_b_BIG_belts_Godlike_Crit_Chance_per_Enraged
 belt_psyker_b_BIG_belts_Godlike_HP_per_hit_per_Berserk
@@ -648,6 +770,40 @@ voltaic_axe_2skill_b_Blessed_Weapon_Damage_Against_Crowd_Blessed_Weapon_Damage_A
 wardrug_basic_b_BIG_inoculator_Godlike_Damage_reduce_in_Berserk
 wardrug_basic_b_BIG_inoculator_Godlike_Exposed_bonus
 wardrug_basic_b_BIG_inoculator_Godlike_Focused_in_green
+```
+
+## Damage_Reflect_Chance_Major:
+can be found on:
+```
+armors
+belts
+inoculator
+inoculator_start
+main_implant
+shields
+signum
+```
+
+special items:
+```
+
+```
+
+## Damage_Reflect_Percent_Major:
+can be found on:
+```
+armors
+belts
+inoculator
+inoculator_start
+main_implant
+shields
+signum
+```
+
+special items:
+```
+
 ```
 
 ## deflect_major:
@@ -2368,7 +2524,12 @@ signum
 
 special items:
 ```
-
+assassin_power_sword_b_s1_incandescence_Godlike_Convert_Dmg_To_Fire
+force_sword_2_b_s1_incandescence_Godlike_Convert_Dmg_To_Fire
+force_sword_3_b_s1_incandescence_Godlike_Convert_Dmg_To_Fire
+force_sword_b_s1_incandescence_Godlike_Convert_Dmg_To_Fire
+heavy_bolter_b_s1_incandescence_Godlike_Convert_Dmg_To_Fire
+radium_carbine_2skill_b_s1_incandescence_Godlike_Convert_Dmg_To_Fire
 ```
 
 ## Increase_all_physical_damage_percent_major:
@@ -2872,6 +3033,21 @@ wardrug_basic_b_BIG_inoculator_Godlike_Heal_on_Crit
 warpbound_armour_b_Big_armours_psyker_Zeal_on_Crit
 ```
 
+## MaxHP_Percentage:
+can be found on:
+```
+armors
+belt
+inoculator
+main_implant
+shields
+```
+
+special items:
+```
+
+```
+
 ## melee_damage_percent_major:
 can be found on:
 ```
@@ -3182,9 +3358,90 @@ special items:
 
 ```
 
+## Minion_Damage_alone:
+can be found on:
+```
+eye_implant
+signum
+weapon_1h_ranged
+weapon_2h_ranged
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_Module_Combustor:
+can be found on:
+```
+techadeptsummon_buff_damage
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_Module_Kastellan:
+can be found on:
+```
+techadeptsummon_buff_damage
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_Module_Kataphron_Destroyer:
+can be found on:
+```
+techadeptsummon_buff_damage
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_Module_Kataphron_Vanguard:
+can be found on:
+```
+techadeptsummon_buff_damage
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_Module_Tarantula:
+can be found on:
+```
+techadeptsummon_buff_damage
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_Module_Vivisector:
+can be found on:
+```
+techadeptsummon_buff_damage
+```
+
+special items:
+```
+
+```
+
 ## Minion_Damage_on_Death_Explosion_Crawler:
 can be found on:
 ```
+belts
 techadeptsummon_vivisector_crawler_weapon
 ```
 
@@ -3208,7 +3465,22 @@ special items:
 ## Minion_Damage_reduce:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_shield
+```
+
+special items:
+```
+
+```
+
+## Minion_Fear_on_Hit:
+can be found on:
+```
+belts
+purity_seal
 ```
 
 special items:
@@ -3219,7 +3491,7 @@ special items:
 ## Minion_Heat_damage:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_altweapon
 techadeptsummon_kataphron_destroyer_mainweapon
@@ -3234,7 +3506,11 @@ special items:
 ## Minion_Heat_resist:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
+techadeptsummon_buff_shield
 techadeptsummon_nechromechanic_turret_weapon
 ```
 
@@ -3246,8 +3522,84 @@ special items:
 ## Minion_HP:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
+techadeptsummon_buff_shield
 techadeptsummon_nechromechanic_turret_weapon
+```
+
+special items:
+```
+
+```
+
+## Minion_HP_Module_Combustor:
+can be found on:
+```
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+```
+
+special items:
+```
+
+```
+
+## Minion_HP_Module_Kastellan:
+can be found on:
+```
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+```
+
+special items:
+```
+
+```
+
+## Minion_HP_Module_Kataphron_Destroyer:
+can be found on:
+```
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+```
+
+special items:
+```
+
+```
+
+## Minion_HP_Module_Kataphron_Vanguard:
+can be found on:
+```
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+```
+
+special items:
+```
+
+```
+
+## Minion_HP_Module_Tarantula:
+can be found on:
+```
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+```
+
+special items:
+```
+
+```
+
+## Minion_HP_Module_Vivisector:
+can be found on:
+```
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
 ```
 
 special items:
@@ -3258,6 +3610,8 @@ special items:
 ## Minion_HP_per_hit:
 can be found on:
 ```
+techadeptsummon_buff_damage
+techadeptsummon_buff_movement_speed
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_altweapon
 techadeptsummon_kastelan_robot_mainweapon
@@ -3276,6 +3630,7 @@ special items:
 ## Minion_HP_per_kill:
 can be found on:
 ```
+techadeptsummon_buff_damage
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_altweapon
 techadeptsummon_kastelan_robot_mainweapon
@@ -3294,8 +3649,29 @@ special items:
 ## Minion_HP_regen:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
 techadeptsummon_nechromechanic_turret_weapon
+```
+
+special items:
+```
+
+```
+
+## Minion_Knockback_on_Hit:
+can be found on:
+```
+techadeptsummon_cremator_crawler_weapon
+techadeptsummon_kastelan_robot_altweapon
+techadeptsummon_kastelan_robot_mainweapon
+techadeptsummon_kataphron_destroyer_altweapon
+techadeptsummon_kataphron_destroyer_mainweapon
+techadeptsummon_kataphron_vanguard_weapon
+techadeptsummon_nechromechanic_turret_weapon
+techadeptsummon_tarantula_turret_weapon
+techadeptsummon_vivisector_crawler_weapon
 ```
 
 special items:
@@ -3306,7 +3682,8 @@ special items:
 ## Minion_Melee_damage:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage
+techadeptsummon_buff_movement_speed
 techadeptsummon_kastelan_robot_mainweapon
 techadeptsummon_kataphron_vanguard_weapon
 techadeptsummon_vivisector_crawler_weapon
@@ -3320,7 +3697,8 @@ special items:
 ## Minion_Physical_damage:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage
+techadeptsummon_buff_movement_speed
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_mainweapon
 techadeptsummon_kataphron_destroyer_altweapon
@@ -3337,7 +3715,11 @@ special items:
 ## Minion_Physical_resist:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
+techadeptsummon_buff_shield
 techadeptsummon_nechromechanic_turret_weapon
 ```
 
@@ -3349,7 +3731,8 @@ special items:
 ## Minion_Ranged_damage:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage
+techadeptsummon_buff_shield
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_altweapon
 techadeptsummon_kastelan_robot_mainweapon
@@ -3366,7 +3749,11 @@ special items:
 ## Minion_Shield:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
+techadeptsummon_buff_shield
 techadeptsummon_nechromechanic_turret_weapon
 ```
 
@@ -3378,7 +3765,7 @@ special items:
 ## Minion_Shield_regen:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_shield
 techadeptsummon_nechromechanic_turret_weapon
 ```
 
@@ -3390,7 +3777,11 @@ special items:
 ## Minion_Speed:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
+techadeptsummon_buff_shield
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_altweapon
 techadeptsummon_kastelan_robot_mainweapon
@@ -3408,6 +3799,8 @@ special items:
 ## Minion_Suppression_damage:
 can be found on:
 ```
+techadeptsummon_buff_damage
+techadeptsummon_buff_movement_speed
 techadeptsummon_cremator_crawler_weapon
 techadeptsummon_kastelan_robot_altweapon
 techadeptsummon_kastelan_robot_mainweapon
@@ -3423,10 +3816,607 @@ special items:
 
 ```
 
+## Minion_TA_Damage_Combustor_Autogun:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Combustor_Las:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Combustor_Melta:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Flat:
+can be found on:
+```
+eye_implant
+purity_seal
+signum
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_AOE:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Blaster_burst:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Blaster_shoot:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Fist_cleave:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Fist_shoot:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Fist_strike:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Flamer_flame:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kastellan_Flamer_shot:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_AOE:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Charge:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Cleave:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Flamer:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Gravcannon:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Phosphor:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Plasma:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Kataphron_Strike:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_on_Death_Explosion_Crawler:
+can be found on:
+```
+belts
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_on_Death_Explosion_Kastelan:
+can be found on:
+```
+belts
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_reduce:
+can be found on:
+```
+armors
+belts
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Tarantula_bolter:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Tarantula_flamer:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Tarantula_lasgun:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Tarantula_launcher:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Vivisector_chainsaw:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_Vivisector_claw:
+can be found on:
+```
+arc_rifle
+main_implant
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Heat_damage:
+can be found on:
+```
+arc_rifle
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Heat_Resist:
+can be found on:
+```
+armors
+belts
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_Cremator:
+can be found on:
+```
+armors
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_Kastellan:
+can be found on:
+```
+armors
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_Kataphron_Destroyer:
+can be found on:
+```
+armors
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_Kataphron_Vanguard:
+can be found on:
+```
+armors
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_Tarantula:
+can be found on:
+```
+armors
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_Vivisector:
+can be found on:
+```
+armors
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Melee_damage:
+can be found on:
+```
+arc_rifle
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Phys_Resist:
+can be found on:
+```
+armors
+belts
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Physical_damage:
+can be found on:
+```
+arc_rifle
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Ranged_damage:
+can be found on:
+```
+arc_rifle
+omnissian_axe
+radium_carbine
+voltaic_axe
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Suppression_damage:
+can be found on:
+```
+eye_implant
+neural_implant
+signum
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Warp_Resist:
+can be found on:
+```
+armors
+belts
+```
+
+special items:
+```
+
+```
+
 ## Minion_Warp_resist:
 can be found on:
 ```
-techadeptsummon_buff
+techadeptsummon_buff_damage_reduce
+techadeptsummon_buff_hp
+techadeptsummon_buff_hp_regen
+techadeptsummon_buff_movement_speed
+techadeptsummon_buff_shield
 techadeptsummon_nechromechanic_turret_weapon
 ```
 
@@ -3482,6 +4472,21 @@ can be found on:
 ```
 armors
 neural_implant
+```
+
+special items:
+```
+
+```
+
+## movement_speed_major_TA:
+can be found on:
+```
+armors
+belts
+inoculator
+neural_implant
+purity_seal
 ```
 
 special items:
@@ -3843,6 +4848,34 @@ voltaic_axe_1skill_b_Blessed_Weapon_Damage_Against_Crowd_Blessed_Weapon_Damage_A
 voltaic_axe_2skill_b_Blessed_Weapon_Damage_Against_Crowd_Blessed_Weapon_Damage_Against_Crowd
 ```
 
+## ShieldHP_Flat:
+can be found on:
+```
+armors
+belts
+inoculator
+inoculator_start
+main_implant
+```
+
+special items:
+```
+
+```
+
+## ShieldHP_regen:
+can be found on:
+```
+inoculator
+inoculator_start
+main_implant
+```
+
+special items:
+```
+
+```
+
 ## Shock_on_Crit_normal:
 can be found on:
 ```
@@ -3917,6 +4950,72 @@ main_implant
 purity_seal
 weapon_1h
 weapon_2h
+```
+
+special items:
+```
+
+```
+
+## skull_event_enchant_1:
+can be found on:
+```
+neural_implant_skull
+```
+
+special items:
+```
+
+```
+
+## skull_event_enchant_2:
+can be found on:
+```
+neural_implant_skull
+```
+
+special items:
+```
+
+```
+
+## skull_event_enchant_3:
+can be found on:
+```
+neural_implant_skull
+```
+
+special items:
+```
+
+```
+
+## skull_event_enchant_4:
+can be found on:
+```
+neural_implant_skull
+```
+
+special items:
+```
+
+```
+
+## skull_event_enchant_5:
+can be found on:
+```
+neural_implant_skull
+```
+
+special items:
+```
+
+```
+
+## skull_event_enchant_6:
+can be found on:
+```
+neural_implant_skull
 ```
 
 special items:
@@ -4469,7 +5568,10 @@ wardrug_basic_b_BIG_inoculator_Godlike_Invulnerability_on_Big_Struck
 ## zeal_max_major:
 can be found on:
 ```
+armors
 eye_implant
+inoculator
+inoculator_start
 neural_implant
 purity_seal
 ```
