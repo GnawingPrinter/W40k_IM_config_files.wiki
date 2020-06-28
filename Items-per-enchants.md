@@ -8,8 +8,6 @@ Lookup items per enchant:
 
 [secondary](https://github.com/GnawingPrinter/W40k_IM_config_files/wiki/Secondary-enchants-per-item)
 
-[all](https://github.com/GnawingPrinter/W40k_IM_config_files/blob/master/items_by_enchants.txt)
-
 list of the available enchants:
 
 ## primary enchants:
