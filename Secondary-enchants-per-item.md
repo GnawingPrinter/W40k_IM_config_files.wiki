@@ -497,8 +497,15 @@ special items:
 can be found on:
 ```
 belts
+chainsword
+eviscerator
+exitus_rifle
 eye_implant
+greataxe
+greatsword
 neural_implant
+power_axe
+power_sword
 signum
 ```
 
@@ -516,15 +523,10 @@ autopistol_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 bolt_pistol_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 boltgun_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 carthean_sword_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
-chainsword_b_BIG_weapons_crusader_melee_chainsaw_Bleed_on_Crit
-chainsword_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 death_cult_blade_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 demolition_armor_b_Demonic_Armour_Damage_from_Bleed_DoT_Demonic_Armour_Damage_from_Bleed_DoT
 electroid_shielding_b_Demonic_Armour_Damage_from_Bleed_DoT_Demonic_Armour_Damage_from_Bleed_DoT
 empyrean_armour_b_Demonic_Armour_Damage_from_Bleed_DoT_Demonic_Armour_Damage_from_Bleed_DoT
-eviscerator_b_BIG_weapons_crusader_melee_chainsaw_Bleed_on_Crit
-eviscerator_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
-exitus_rifle_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 fabricator_distortion_armour_b_Demonic_Armour_Damage_from_Bleed_DoT_Demonic_Armour_Damage_from_Bleed_DoT
 force_rod_2_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 force_rod_3_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
@@ -537,8 +539,6 @@ force_sword_3_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 force_sword_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 grav_gun_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 grav_pistol_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
-greataxe_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
-greatsword_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 grenade_launcher_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 heavy_bolter_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 heavy_flamer_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
@@ -558,9 +558,7 @@ omnissian_axe_2skill_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_
 plasma_cannon_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 plasma_gun_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 plasma_pistol_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
-power_axe_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 power_hammer_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
-power_sword_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 radium_carbine_1skill_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 radium_carbine_2skill_b_Demonic_Weapon_Bleed_DoT_On_Hit_Demonic_Weapon_Bleed_DoT_On_Hit
 sentinel_armor_b_Demonic_Armour_Damage_from_Bleed_DoT_Demonic_Armour_Damage_from_Bleed_DoT
@@ -580,46 +578,6 @@ can be found on:
 ```
 purity_seal
 signum
-```
-
-special items:
-```
-
-```
-
-## bonus_damage_biomancy_major:
-can be found on:
-```
-belt_psyker
-force_rod
-force_rod_2
-force_rod_3
-force_staff
-force_staff_2
-force_staff_3
-force_sword
-force_sword_2
-force_sword_3
-```
-
-special items:
-```
-
-```
-
-## bonus_damage_pyromancy_major:
-can be found on:
-```
-belt_psyker
-force_rod
-force_rod_2
-force_rod_3
-force_staff
-force_staff_2
-force_staff_3
-force_sword
-force_sword_2
-force_sword_3
 ```
 
 special items:
@@ -3194,6 +3152,28 @@ special items:
 
 ```
 
+## Loot_quality_minor:
+can be found on:
+```
+all_item
+```
+
+special items:
+```
+
+```
+
+## Loot_quantity_minor:
+can be found on:
+```
+all_item
+```
+
+special items:
+```
+
+```
+
 ## Max_hp_from_survival:
 can be found on:
 ```
@@ -3229,6 +3209,260 @@ sniper_rifle_b_Blessed_Weapon_Surprise_Buff_Blessed_Weapon_Surprise_Buff
 can be found on:
 ```
 inoculator
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Afraid_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Bleeding_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Burning_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Medium_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Normal_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Poisoned_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Shocked_Slowed_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_Damage_against_Stunned_minor:
+can be found on:
+```
+neural_implant
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Minion_damage_bonus_in_crowd_major:
+can be found on:
+```
+shields
+signum
+weapon_1h_melee
+weapon_2h_melee
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Damage_reduce_minor:
+can be found on:
+```
+eye_implant
+inoculator
+main_implant
+neural_implant
+purity_seal
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Heat_damage_minor:
+can be found on:
+```
+eye_implant
+neural_implant
+purity_seal
+signum
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Heat_Resist_minor:
+can be found on:
+```
+eye_implant
+inoculator
+main_implant
+neural_implant
+purity_seal
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_minor:
+can be found on:
+```
+armors
+belts
+inoculator
+main_implant
+purity_seal
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_HP_regen:
+can be found on:
+```
+armors
+belts
+main_implant
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Melee_damage_minor:
+can be found on:
+```
+eye_implant
+neural_implant
+purity_seal
+signum
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Phys_Resist_minor:
+can be found on:
+```
+eye_implant
+inoculator
+main_implant
+neural_implant
+purity_seal
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Physical_damage_minor:
+can be found on:
+```
+eye_implant
+neural_implant
+purity_seal
+signum
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Ranged_damage_minor:
+can be found on:
+```
+eye_implant
+neural_implant
+purity_seal
+signum
+```
+
+special items:
+```
+
+```
+
+## Minion_TA_Warp_Resist_minor:
+can be found on:
+```
+eye_implant
+inoculator
+main_implant
+neural_implant
+purity_seal
 ```
 
 special items:
@@ -5175,6 +5409,24 @@ wardrug_basic_b_BIG_inoculator_Godlike_Focused_in_green
 wardrug_basic_b_BIG_inoculator_Godlike_Miss_Chance_for_Shock
 ```
 
+## Suppression_Damage_Reduce_Major:
+can be found on:
+```
+armors
+belts
+inoculator
+inoculator_start
+main_implant
+neural_implant
+purity_seal
+shields
+```
+
+special items:
+```
+
+```
+
 ## Suppression_from_Execution:
 can be found on:
 ```
@@ -5346,6 +5598,37 @@ can be found on:
 armors
 inoculator
 main_implant
+```
+
+special items:
+```
+
+```
+
+## Xp_Bonus_Minor:
+can be found on:
+```
+armors
+inoculator
+main_implant
+shields
+weapon_1h
+weapon_2h
+```
+
+special items:
+```
+
+```
+
+## Xp_Bonus_Minor_Small:
+can be found on:
+```
+belts
+eye_implant
+neural_implant
+purity_seal
+signum
 ```
 
 special items:
